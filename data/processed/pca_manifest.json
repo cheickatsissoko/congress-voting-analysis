@@ -1,0 +1,21 @@
+{
+  "as_of": "2026-11-24",
+  "source_manifest_sha256": "598e43756ae462546f4ecfd7a4d6464137f211baebe788e3cc2a2d3b9db9208f",
+  "methods": [
+    "covariance",
+    "standardized"
+  ],
+  "solver": "scipy.linalg.eigh on centered member Gram matrix / (n - 1)",
+  "preprocessing": "Same members, votes, and mean imputation as baseline SVD; optional ddof=1 scaling after imputation",
+  "reference_hashes": {
+    "metrics.csv": "d99fee05b45e2a63f29e37c84a44f3361b261ae8d2b0c742c496b3d02b5fc2a3",
+    "member_coordinates.csv": "bc0e27472310f3acfd877c9d667841019e054b7bb2b9eb712f0b82699055ce37"
+  },
+  "max_covariance_aligned_relative_error": 6.9391012564814185e-15,
+  "versions": {
+    "python": "3.12.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1"
+  }
+}

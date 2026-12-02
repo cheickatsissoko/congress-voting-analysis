@@ -1,0 +1,5 @@
+domain,all_later_rollcalls,train,validation,test
+healthcare,12,8,2,2
+guns,1,1,0,0
+policing,5,2,0,0
+military_action,22,6,9,6

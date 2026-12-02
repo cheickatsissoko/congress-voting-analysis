@@ -1,0 +1,49 @@
+{
+  "source_url": "https://data.riksdagen.se/dataset/votering/votering-202425.csv.zip",
+  "checked_on": "2026-12-02",
+  "sha256": "30f94c98e758ac91b26172a09de0c88352ae160f66e1777c9414175ce70901ea",
+  "format": "Headerless UTF-8 CSV in ZIP; 14 columns; member IDs must remain strings",
+  "columns": [
+    "session",
+    "report",
+    "vote_id",
+    "proposal_point",
+    "name",
+    "member_id",
+    "party",
+    "constituency",
+    "vote",
+    "vote_type",
+    "seat",
+    "gender",
+    "birth_year",
+    "date"
+  ],
+  "records": 228944,
+  "members": 371,
+  "rollcalls": 656,
+  "first_vote_date": "2024-09-25",
+  "last_vote_date": "2025-06-18",
+  "parties": [
+    "-",
+    "C",
+    "KD",
+    "L",
+    "M",
+    "MP",
+    "S",
+    "SD",
+    "V"
+  ],
+  "vote_counts": {
+    "Ja": 131887,
+    "Nej": 39242,
+    "Frånvarande": 34838,
+    "Avstår": 22977
+  },
+  "duplicate_member_vote_keys": 0,
+  "same_vote_multiple_dates": 0,
+  "domain_text_available_in_bulk": false,
+  "next_join": "Session + report + proposal point to official report/motion text; validate against document API",
+  "scope": "Source/schema feasibility audit only; no Swedish predictive model has been fitted"
+}

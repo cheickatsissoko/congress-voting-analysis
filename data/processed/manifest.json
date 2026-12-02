@@ -1,0 +1,1036 @@
+{
+  "as_of": "2026-11-24",
+  "start_congress": 97,
+  "end_congress": 119,
+  "chambers": [
+    "House",
+    "Senate"
+  ],
+  "specifications": [
+    {
+      "name": "baseline",
+      "min_participation": 0.8,
+      "min_term_coverage": 0.5,
+      "min_rollcall_coverage": 0.5,
+      "min_minority_share": 0.0,
+      "include_announced": false,
+      "centered": true,
+      "imputation": "rollcall_mean"
+    },
+    {
+      "name": "high_coverage",
+      "min_participation": 0.9,
+      "min_term_coverage": 0.75,
+      "min_rollcall_coverage": 0.5,
+      "min_minority_share": 0.0,
+      "include_announced": false,
+      "centered": true,
+      "imputation": "rollcall_mean"
+    },
+    {
+      "name": "contested_votes",
+      "min_participation": 0.8,
+      "min_term_coverage": 0.5,
+      "min_rollcall_coverage": 0.5,
+      "min_minority_share": 0.05,
+      "include_announced": false,
+      "centered": true,
+      "imputation": "rollcall_mean"
+    },
+    {
+      "name": "include_paired_announced",
+      "min_participation": 0.8,
+      "min_term_coverage": 0.5,
+      "min_rollcall_coverage": 0.5,
+      "min_minority_share": 0.0,
+      "include_announced": true,
+      "centered": true,
+      "imputation": "rollcall_mean"
+    },
+    {
+      "name": "zero_uncentered",
+      "min_participation": 0.8,
+      "min_term_coverage": 0.5,
+      "min_rollcall_coverage": 0.5,
+      "min_minority_share": 0.0,
+      "include_announced": false,
+      "centered": false,
+      "imputation": "zero"
+    }
+  ],
+  "versions": {
+    "python": "3.12.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "sources": [
+    {
+      "file": "H097_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H097_votes.csv",
+      "bytes": 8866729,
+      "sha256": "a0d5e53090cc894738703e0f547cd4741fc9f53c28b5943b8d0ea45ced94a5e8",
+      "retrieved_at_utc": "2026-11-24T22:23:03.356224+00:00"
+    },
+    {
+      "file": "H097_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H097_members.csv",
+      "bytes": 55770,
+      "sha256": "a9b9f1acb51e3181f72b0184cee93a6e4572864a73bd49c0146bc689b34f5f09",
+      "retrieved_at_utc": "2026-11-24T22:22:58.451657+00:00"
+    },
+    {
+      "file": "H097_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H097_rollcalls.csv",
+      "bytes": 237891,
+      "sha256": "9267054d88a63a36eb416f9807f9f8738659a9b8d196221eb5693c2dc323c868",
+      "retrieved_at_utc": "2026-11-24T22:22:58.603028+00:00"
+    },
+    {
+      "file": "H098_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H098_votes.csv",
+      "bytes": 9974092,
+      "sha256": "967f4f3f90d06a8f2b23a41ca38f4183c52a8b5aa73b37cac83b82a764500285",
+      "retrieved_at_utc": "2026-11-24T22:22:59.539296+00:00"
+    },
+    {
+      "file": "H098_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H098_members.csv",
+      "bytes": 56128,
+      "sha256": "8cce6d2a0fca209ccfcda3acc99717102b8113df6f58c67af2a71ef849b66d78",
+      "retrieved_at_utc": "2026-11-24T22:22:58.796319+00:00"
+    },
+    {
+      "file": "H098_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H098_rollcalls.csv",
+      "bytes": 296978,
+      "sha256": "7185f324cd2419ba8f72b0450c5e532385e62e4a9f3800e9d4bbc0787ba379f8",
+      "retrieved_at_utc": "2026-11-24T22:22:59.117315+00:00"
+    },
+    {
+      "file": "H099_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H099_votes.csv",
+      "bytes": 9795068,
+      "sha256": "1ed8f2d29236eda4e20bf929c6843f7e256f39b9f6cccd663cf134eee7f9232b",
+      "retrieved_at_utc": "2026-11-24T22:23:00.783469+00:00"
+    },
+    {
+      "file": "H099_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H099_members.csv",
+      "bytes": 54966,
+      "sha256": "e290667d774d53cb6804def462321ad1f1de35b0ae3af6f3183a26bea09ea232",
+      "retrieved_at_utc": "2026-11-24T22:22:59.501951+00:00"
+    },
+    {
+      "file": "H099_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H099_rollcalls.csv",
+      "bytes": 248838,
+      "sha256": "c3207a75e0fc915b17994ff2dfa554ac11f37b0f986df238c265398fc18503d5",
+      "retrieved_at_utc": "2026-11-24T22:23:00.005746+00:00"
+    },
+    {
+      "file": "H100_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H100_votes.csv",
+      "bytes": 10657958,
+      "sha256": "c8c8deac53f42eea09f8634bb618cfa13c2064555b9aa72e6c07ff42df154ffc",
+      "retrieved_at_utc": "2026-11-24T22:23:06.059801+00:00"
+    },
+    {
+      "file": "H100_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H100_members.csv",
+      "bytes": 55540,
+      "sha256": "5bc5c01128a33f2c2f14603578c7af4d9094e59d2c59f635cbe23e6d5c43cf88",
+      "retrieved_at_utc": "2026-11-24T22:23:00.367133+00:00"
+    },
+    {
+      "file": "H100_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H100_rollcalls.csv",
+      "bytes": 243240,
+      "sha256": "d85e0386c5ba13eff20f91747fe5e987ad258b9505f82c167c60db7c72a8fe99",
+      "retrieved_at_utc": "2026-11-24T22:23:00.869104+00:00"
+    },
+    {
+      "file": "H101_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H101_votes.csv",
+      "bytes": 10018523,
+      "sha256": "65df6cefb2a3abc71a7ae2def2845464dfa275e6e52d37cbd79079ca11b346fa",
+      "retrieved_at_utc": "2026-11-24T22:23:01.931483+00:00"
+    },
+    {
+      "file": "H101_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H101_members.csv",
+      "bytes": 55922,
+      "sha256": "64955660761475bda6d153d893776badba317fb579560ccf691d42472631a50a",
+      "retrieved_at_utc": "2026-11-24T22:23:01.185791+00:00"
+    },
+    {
+      "file": "H101_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H101_rollcalls.csv",
+      "bytes": 258261,
+      "sha256": "c0a123876b2a4b63008004da40cc2d111b0c5a534c31e8d6b2af26ff2d078466",
+      "retrieved_at_utc": "2026-11-24T22:23:01.811063+00:00"
+    },
+    {
+      "file": "H102_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H102_votes.csv",
+      "bytes": 10314544,
+      "sha256": "3f69f11caeb690497b0a37ab3668acdc9c531386961a23cf84110ada104fd1bb",
+      "retrieved_at_utc": "2026-11-24T22:23:02.911762+00:00"
+    },
+    {
+      "file": "H102_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H102_members.csv",
+      "bytes": 55320,
+      "sha256": "677df8e60b14acdfd1027f1257722632cc19456577941531f53b2af9691c4438",
+      "retrieved_at_utc": "2026-11-24T22:23:02.245399+00:00"
+    },
+    {
+      "file": "H102_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H102_rollcalls.csv",
+      "bytes": 398357,
+      "sha256": "1c76211984c5ff10e65399d0f3940775663905065a4210eddd0dc50e555a69c5",
+      "retrieved_at_utc": "2026-11-24T22:23:03.016352+00:00"
+    },
+    {
+      "file": "H103_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H103_votes.csv",
+      "bytes": 12679436,
+      "sha256": "28a2bc1241d0c0a3608584c44c40c4b1f56856ef04172ff46c777a0b334b2772",
+      "retrieved_at_utc": "2026-11-24T22:23:04.137394+00:00"
+    },
+    {
+      "file": "H103_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H103_members.csv",
+      "bytes": 56254,
+      "sha256": "a6091286f145d4e04c3fd2e7038a88760e7d87985e27ee54d82d880701ae3b33",
+      "retrieved_at_utc": "2026-11-24T22:23:03.346026+00:00"
+    },
+    {
+      "file": "H103_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H103_rollcalls.csv",
+      "bytes": 449126,
+      "sha256": "c95f4a4001b94751b0442bd84ba3edfa1b55d8ce702dc1cf210b812bc6286393",
+      "retrieved_at_utc": "2026-11-24T22:23:04.153188+00:00"
+    },
+    {
+      "file": "H104_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H104_votes.csv",
+      "bytes": 15397751,
+      "sha256": "ee06457c593200a50b96869b8840cc79b450d6cf734ce361064cf5fef6f407ae",
+      "retrieved_at_utc": "2026-11-24T22:23:12.069052+00:00"
+    },
+    {
+      "file": "H104_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H104_members.csv",
+      "bytes": 55336,
+      "sha256": "6cb76317d8374740b166ff29c67091318f672001dbe68f7bcf9fb71e9c758362",
+      "retrieved_at_utc": "2026-11-24T22:23:04.453773+00:00"
+    },
+    {
+      "file": "H104_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H104_rollcalls.csv",
+      "bytes": 565531,
+      "sha256": "50cdf9e3c83582553701233e19ac74ff7e8866fff74100813250df9b8156defd",
+      "retrieved_at_utc": "2026-11-24T22:23:04.738842+00:00"
+    },
+    {
+      "file": "H105_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H105_votes.csv",
+      "bytes": 13352026,
+      "sha256": "fae3c73367b609f5ad475b8edb902ca8a52397b998e3a986c1c2ad6685860a00",
+      "retrieved_at_utc": "2026-11-24T22:23:06.080438+00:00"
+    },
+    {
+      "file": "H105_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H105_members.csv",
+      "bytes": 54379,
+      "sha256": "867b46eb1d2ff87e0abcb95bddf04ce1527882c31180397d922f138ddfa185fd",
+      "retrieved_at_utc": "2026-11-24T22:23:05.059015+00:00"
+    },
+    {
+      "file": "H105_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H105_rollcalls.csv",
+      "bytes": 484057,
+      "sha256": "87241b3a6f269ac95d2d1f170071935fcdf4d318af14dec84cf44db41b5065a0",
+      "retrieved_at_utc": "2026-11-24T22:23:05.905595+00:00"
+    },
+    {
+      "file": "H106_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H106_votes.csv",
+      "bytes": 13708248,
+      "sha256": "2b503686f9e7079ff6353c2d629919f335b5f170e9045eefa0ac1c425d1135dc",
+      "retrieved_at_utc": "2026-11-24T22:23:07.704015+00:00"
+    },
+    {
+      "file": "H106_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H106_members.csv",
+      "bytes": 53660,
+      "sha256": "79fdc1fdc6621e31149d22c53f3a7383be2ddaa6992aab0dabaeccf76b332b48",
+      "retrieved_at_utc": "2026-11-24T22:23:06.374060+00:00"
+    },
+    {
+      "file": "H106_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H106_rollcalls.csv",
+      "bytes": 347494,
+      "sha256": "52f824accf1e23f58cac5ebcb1f7eb82635e09ae38e890dfc4365a03875a4e2e",
+      "retrieved_at_utc": "2026-11-24T22:23:06.613455+00:00"
+    },
+    {
+      "file": "H107_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H107_votes.csv",
+      "bytes": 11079068,
+      "sha256": "3ee11ef8e5732b767a5e5ca872534e1ca55a25b28c182e88936e1aaae5d2bf1e",
+      "retrieved_at_utc": "2026-11-24T22:23:08.824194+00:00"
+    },
+    {
+      "file": "H107_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H107_members.csv",
+      "bytes": 53541,
+      "sha256": "29f3d43dd232d3066ee87c4dae12bdb6cc7cc1281f3f7133e02c656231110cda",
+      "retrieved_at_utc": "2026-11-24T22:23:06.997881+00:00"
+    },
+    {
+      "file": "H107_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H107_rollcalls.csv",
+      "bytes": 169389,
+      "sha256": "0394da0e82b4dc78691727707b4802f71bbc027cff070615692d5c16a87db27b",
+      "retrieved_at_utc": "2026-11-24T22:23:07.489171+00:00"
+    },
+    {
+      "file": "H108_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H108_votes.csv",
+      "bytes": 13796479,
+      "sha256": "91698a153a36236364b1bfde66c38e47a6539f30b7d48fba3486e6efb9eca7be",
+      "retrieved_at_utc": "2026-11-24T22:23:09.759026+00:00"
+    },
+    {
+      "file": "H108_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H108_members.csv",
+      "bytes": 52964,
+      "sha256": "233dc943d983f40a09eeb7f86e7161a720907a2c63a51e454518ad7d7e8f5806",
+      "retrieved_at_utc": "2026-11-24T22:23:08.078372+00:00"
+    },
+    {
+      "file": "H108_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H108_rollcalls.csv",
+      "bytes": 229459,
+      "sha256": "c355745f3cfa492e8b0c5fce334987ce8207e2fd36548d73598f02b2cb13aa8b",
+      "retrieved_at_utc": "2026-11-24T22:23:08.605890+00:00"
+    },
+    {
+      "file": "H109_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H109_votes.csv",
+      "bytes": 13741310,
+      "sha256": "872768b81b686a3defbe21bd7bfb5c002f0e11138a901e02fd5ba15870c80480",
+      "retrieved_at_utc": "2026-11-24T22:23:11.652800+00:00"
+    },
+    {
+      "file": "H109_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H109_members.csv",
+      "bytes": 52964,
+      "sha256": "3b747bba26c81fd15e25f2cd53ec6749e8e61d7f3ddacd244660017c29650895",
+      "retrieved_at_utc": "2026-11-24T22:23:09.203116+00:00"
+    },
+    {
+      "file": "H109_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H109_rollcalls.csv",
+      "bytes": 232817,
+      "sha256": "4c1bc7d4b97db7afa67e08ed20748044b5d501a54290f7d549c2f83a888c5062",
+      "retrieved_at_utc": "2026-11-24T22:23:09.736945+00:00"
+    },
+    {
+      "file": "H110_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H110_votes.csv",
+      "bytes": 21530803,
+      "sha256": "89216bccaf794c2ccbc7a3b00ff1d8b96c33b22059c6885d0c180580de2afc95",
+      "retrieved_at_utc": "2026-11-24T22:23:13.226501+00:00"
+    },
+    {
+      "file": "H110_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H110_members.csv",
+      "bytes": 55450,
+      "sha256": "1977690bc019d753d979ef0225f47485fc515954e232a0374e487eda565434f5",
+      "retrieved_at_utc": "2026-11-24T22:23:10.092501+00:00"
+    },
+    {
+      "file": "H110_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H110_rollcalls.csv",
+      "bytes": 351769,
+      "sha256": "6d104ab69b5bf1a124f88455e2d302005677a53b156326504eb1d915b3d4f4cc",
+      "retrieved_at_utc": "2026-11-24T22:23:10.792150+00:00"
+    },
+    {
+      "file": "H111_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H111_votes.csv",
+      "bytes": 18500379,
+      "sha256": "0d39896f0b12c7230a2e14d20cdce6040131c52c21308843582f219704604fc7",
+      "retrieved_at_utc": "2026-11-24T22:23:16.870220+00:00"
+    },
+    {
+      "file": "H111_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H111_members.csv",
+      "bytes": 54794,
+      "sha256": "1f81c0705f61214ec54cd9eb32c30986174aaaa7732d1361c28fde61267befc3",
+      "retrieved_at_utc": "2026-11-24T22:23:12.107154+00:00"
+    },
+    {
+      "file": "H111_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H111_rollcalls.csv",
+      "bytes": 339822,
+      "sha256": "437f553e2ef16b2e8282b7888a04e263c180954317f0f25b405e3520e044bb6c",
+      "retrieved_at_utc": "2026-11-24T22:23:12.821428+00:00"
+    },
+    {
+      "file": "H112_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H112_votes.csv",
+      "bytes": 18830277,
+      "sha256": "23c9f802dae8dee48bbe150c48b14f7a18b575a0e4a22cfda5b12db8ae695182",
+      "retrieved_at_utc": "2026-11-24T22:23:14.991728+00:00"
+    },
+    {
+      "file": "H112_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H112_members.csv",
+      "bytes": 53357,
+      "sha256": "e004f6f59708ccdd078a1a0c8c9df2ae0e70002fa74f46292afcf5414606c095",
+      "retrieved_at_utc": "2026-11-24T22:23:13.245937+00:00"
+    },
+    {
+      "file": "H112_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H112_rollcalls.csv",
+      "bytes": 297399,
+      "sha256": "e52a3c5d1d1e0d16707f2fc6b4280165c849398482c11eb8654b664a1433a4dc",
+      "retrieved_at_utc": "2026-11-24T22:23:13.901357+00:00"
+    },
+    {
+      "file": "H113_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H113_votes.csv",
+      "bytes": 13946043,
+      "sha256": "32d66320fe5764aff27e7c6379d41a6f108a48e3cc16a35f0615e450d87d3d15",
+      "retrieved_at_utc": "2026-11-24T22:23:17.563306+00:00"
+    },
+    {
+      "file": "H113_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H113_members.csv",
+      "bytes": 52799,
+      "sha256": "d483206f6b3d7d0720d60c12572eb697a32eb9a480c6636db5e3c3a888817467",
+      "retrieved_at_utc": "2026-11-24T22:23:14.327792+00:00"
+    },
+    {
+      "file": "H113_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H113_rollcalls.csv",
+      "bytes": 244460,
+      "sha256": "34032467e369abfb4ff3267c03566792fd5084d735fea28b0decd2115a121468",
+      "retrieved_at_utc": "2026-11-24T22:23:14.955820+00:00"
+    },
+    {
+      "file": "H114_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H114_votes.csv",
+      "bytes": 16530175,
+      "sha256": "7fe3129525cb0eeb74117cfbb49cefa91c46d7b5aab0310489177c2cab7c262a",
+      "retrieved_at_utc": "2026-11-24T22:23:16.477138+00:00"
+    },
+    {
+      "file": "H114_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H114_members.csv",
+      "bytes": 52535,
+      "sha256": "b56416c46bda788c08a61b10b95409e56850ab62b257a9b75116ec36cd502e1d",
+      "retrieved_at_utc": "2026-11-24T22:23:15.338852+00:00"
+    },
+    {
+      "file": "H114_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H114_rollcalls.csv",
+      "bytes": 252372,
+      "sha256": "4a4866fae2339d2438134d9cebcbe167aed15716209f5a8428c457dc5f4b79e0",
+      "retrieved_at_utc": "2026-11-24T22:23:16.195237+00:00"
+    },
+    {
+      "file": "H115_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H115_votes.csv",
+      "bytes": 13851309,
+      "sha256": "798265ddff6b040970b2202b0e90304015981c301c02c9360e85f952b9a7af4b",
+      "retrieved_at_utc": "2026-11-24T22:23:17.741352+00:00"
+    },
+    {
+      "file": "H115_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H115_members.csv",
+      "bytes": 55031,
+      "sha256": "cb6bdc1e6ecbdb73ee6e3600ddbc6ff65d42ce71cc96cad815c7ad928e496523",
+      "retrieved_at_utc": "2026-11-24T22:23:16.823487+00:00"
+    },
+    {
+      "file": "H115_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H115_rollcalls.csv",
+      "bytes": 240621,
+      "sha256": "b47788c5d1b2fdfe6b9804d525019386ae44ec1a0541584e9200d380e44cd95b",
+      "retrieved_at_utc": "2026-11-24T22:23:17.432521+00:00"
+    },
+    {
+      "file": "H116_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H116_votes.csv",
+      "bytes": 11011046,
+      "sha256": "29826cde6e967daa67d751472e360d78a0dcfcc1cb8bd98f1fc9709ce82a8efb",
+      "retrieved_at_utc": "2026-11-24T22:23:22.695462+00:00"
+    },
+    {
+      "file": "H116_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H116_members.csv",
+      "bytes": 54828,
+      "sha256": "f9ec0ceec0e5e041d70e7bda3062a4499541b609b00265b9ca67965cc352f0c3",
+      "retrieved_at_utc": "2026-11-24T22:23:17.861538+00:00"
+    },
+    {
+      "file": "H116_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H116_rollcalls.csv",
+      "bytes": 180668,
+      "sha256": "820b7436eb17b55a0800ef64708a8eec1119a7097acd543ab2fb8aca42395549",
+      "retrieved_at_utc": "2026-11-24T22:23:18.103334+00:00"
+    },
+    {
+      "file": "H117_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H117_votes.csv",
+      "bytes": 11467313,
+      "sha256": "62a731f97ed51ea1f89a7e15c78c339aac54c45cc4417c7f57eb7f6331907eb6",
+      "retrieved_at_utc": "2026-11-24T22:23:19.136997+00:00"
+    },
+    {
+      "file": "H117_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H117_members.csv",
+      "bytes": 55320,
+      "sha256": "46076a6740c77fa8d1a8821324ef54d04cfbc4e420995adcdb351a6a2077110b",
+      "retrieved_at_utc": "2026-11-24T22:23:18.235562+00:00"
+    },
+    {
+      "file": "H117_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H117_rollcalls.csv",
+      "bytes": 191014,
+      "sha256": "266676eb0cf947609ae80f43dbe10264e9ac2ace3b1ffbcae987511a7be28249",
+      "retrieved_at_utc": "2026-11-24T22:23:18.593907+00:00"
+    },
+    {
+      "file": "H118_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H118_votes.csv",
+      "bytes": 14621311,
+      "sha256": "339328e478103eba32d454ea9c8e6bb394194f490b0cfdc09b40a0b3edb38ffd",
+      "retrieved_at_utc": "2026-11-24T22:23:25.884001+00:00"
+    },
+    {
+      "file": "H118_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H118_members.csv",
+      "bytes": 52447,
+      "sha256": "692e345247d81612107357f872bd0fe34edaabf99fa174e13e2e22711f1cb862",
+      "retrieved_at_utc": "2026-11-24T22:23:18.987232+00:00"
+    },
+    {
+      "file": "H118_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H118_rollcalls.csv",
+      "bytes": 218261,
+      "sha256": "2dcb31eefd4f69ff0b6de4bc5ad33f39b5339cb8eeb4d369a961a1f98f5c9bff",
+      "retrieved_at_utc": "2026-11-24T22:23:19.558304+00:00"
+    },
+    {
+      "file": "H119_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/H119_votes.csv",
+      "bytes": 7942401,
+      "sha256": "5e573ee99be02cfe1f850cae57c2ddc4302d68136113ca3fc884b30ff9f79cd6",
+      "retrieved_at_utc": "2026-11-24T22:23:25.018840+00:00"
+    },
+    {
+      "file": "H119_members.csv",
+      "url": "https://voteview.com/static/data/out/members/H119_members.csv",
+      "bytes": 52610,
+      "sha256": "6a6391d9a257810c0faf2321efe0f4dc79746b05589ee3ae58eddd19adf544bf",
+      "retrieved_at_utc": "2026-11-24T22:23:19.891703+00:00"
+    },
+    {
+      "file": "H119_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/H119_rollcalls.csv",
+      "bytes": 139141,
+      "sha256": "f1f7e518a8ef246333891028048b114f8c51615537ea7fad988e570efbf62b9f",
+      "retrieved_at_utc": "2026-11-24T22:23:20.277000+00:00"
+    },
+    {
+      "file": "S097_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S097_votes.csv",
+      "bytes": 2555722,
+      "sha256": "3b7563e15fc207a068371dc250d2a6eaf80ae929668206c8b8a29f175c551527",
+      "retrieved_at_utc": "2026-11-24T22:23:21.020713+00:00"
+    },
+    {
+      "file": "S097_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S097_members.csv",
+      "bytes": 13175,
+      "sha256": "dfc78884fe2f3c1b36d4b93a3e9a93b8084b2cb9fe141ec99e181aee86b30e69",
+      "retrieved_at_utc": "2026-11-24T22:23:21.284031+00:00"
+    },
+    {
+      "file": "S097_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S097_rollcalls.csv",
+      "bytes": 305247,
+      "sha256": "e6716e380ca91c7a5ed8f5e4b12bcc84f5c13f4aeabdf43d1db9b326d7f5496a",
+      "retrieved_at_utc": "2026-11-24T22:23:21.800317+00:00"
+    },
+    {
+      "file": "S098_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S098_votes.csv",
+      "bytes": 1758114,
+      "sha256": "456a0795b8e39102036117012c0fbb157e6f90af795fd8d821e51d4eac749e00",
+      "retrieved_at_utc": "2026-11-24T22:23:22.656869+00:00"
+    },
+    {
+      "file": "S098_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S098_members.csv",
+      "bytes": 13315,
+      "sha256": "59ab62d9a0340fff33dd160a2ef1f993e011f45201bfd9d9f6a55b280a327b62",
+      "retrieved_at_utc": "2026-11-24T22:23:22.915190+00:00"
+    },
+    {
+      "file": "S098_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S098_rollcalls.csv",
+      "bytes": 217152,
+      "sha256": "dbcba62bd41fcb98d14c4ea456438960a5aa6e1b54aff5113b043e831385e093",
+      "retrieved_at_utc": "2026-11-24T22:23:23.131568+00:00"
+    },
+    {
+      "file": "S099_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S099_votes.csv",
+      "bytes": 1970067,
+      "sha256": "6e889969d02a6bc67c061f4c4c98c4e850b00eed03f19931dfb629cf6d1db4a1",
+      "retrieved_at_utc": "2026-11-24T22:23:23.659956+00:00"
+    },
+    {
+      "file": "S099_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S099_members.csv",
+      "bytes": 13118,
+      "sha256": "86db87d1171c04a07af108677f9f8e9bba729a3ee20d9125988b87fdb640a894",
+      "retrieved_at_utc": "2026-11-24T22:23:23.392635+00:00"
+    },
+    {
+      "file": "S099_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S099_rollcalls.csv",
+      "bytes": 230879,
+      "sha256": "2f7631459eacbe5613744dfe82cd72800ba9876ac584000e8c8e5dcecc53ab32",
+      "retrieved_at_utc": "2026-11-24T22:23:23.929726+00:00"
+    },
+    {
+      "file": "S100_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S100_votes.csv",
+      "bytes": 2182715,
+      "sha256": "e9cd1a41aa3e83c1d7b19795f655899452d1982b6a5d3149894cea4d1a191a5e",
+      "retrieved_at_utc": "2026-11-24T22:23:24.430486+00:00"
+    },
+    {
+      "file": "S100_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S100_members.csv",
+      "bytes": 13160,
+      "sha256": "92ecde9a4cab801d744b4678e3b09a6a90b868d22cd92e87e837236420ddb8f9",
+      "retrieved_at_utc": "2026-11-24T22:23:24.193969+00:00"
+    },
+    {
+      "file": "S100_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S100_rollcalls.csv",
+      "bytes": 223514,
+      "sha256": "e1cb13d446cdbd241a3b832342ce659d3085ab164eb8fa5ebfd7016cd558dbf4",
+      "retrieved_at_utc": "2026-11-24T22:23:24.698264+00:00"
+    },
+    {
+      "file": "S101_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S101_votes.csv",
+      "bytes": 1735838,
+      "sha256": "20344996c0fe510dea0511ddae987e991a02c92388dbb3b77a5a3ff00c09dfda",
+      "retrieved_at_utc": "2026-11-24T22:23:26.224667+00:00"
+    },
+    {
+      "file": "S101_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S101_members.csv",
+      "bytes": 13218,
+      "sha256": "445465749869ade31f3dfe511d1d0060c67758d6a983e811410d9d773cbef0fa",
+      "retrieved_at_utc": "2026-11-24T22:23:24.975555+00:00"
+    },
+    {
+      "file": "S101_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S101_rollcalls.csv",
+      "bytes": 282168,
+      "sha256": "b9181f85008e4510252efc2f86a599063fbaba34f2e40422b3177ee621a691db",
+      "retrieved_at_utc": "2026-11-24T22:23:25.419418+00:00"
+    },
+    {
+      "file": "S102_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S102_votes.csv",
+      "bytes": 1517224,
+      "sha256": "6683a1c38b047bb028725525ca8de5b0682db03c957373372cb849d4044cdf60",
+      "retrieved_at_utc": "2026-11-24T22:23:25.624171+00:00"
+    },
+    {
+      "file": "S102_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S102_members.csv",
+      "bytes": 13235,
+      "sha256": "46b5545e643f2dd4372df7e2afff8cc1874664f5c24f5b16b49ca0074566897d",
+      "retrieved_at_utc": "2026-11-24T22:23:25.689041+00:00"
+    },
+    {
+      "file": "S102_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S102_rollcalls.csv",
+      "bytes": 306102,
+      "sha256": "35ebc39b3e05957f14dbed0f5faf2ad7dd8c38b672fcb77ed7ec35463e04cfba",
+      "retrieved_at_utc": "2026-11-24T22:23:26.081726+00:00"
+    },
+    {
+      "file": "S103_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S103_votes.csv",
+      "bytes": 2012187,
+      "sha256": "dad5497055144f553cf317e12be599f46e5724ab093e07ae59e898c0a8e5eb4d",
+      "retrieved_at_utc": "2026-11-24T22:23:26.373028+00:00"
+    },
+    {
+      "file": "S103_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S103_members.csv",
+      "bytes": 13428,
+      "sha256": "bef8752a2110de4165c91a42ca59ef902ef601a75cf2f64c4fcdeaaa48d62cf4",
+      "retrieved_at_utc": "2026-11-24T22:23:26.139430+00:00"
+    },
+    {
+      "file": "S103_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S103_rollcalls.csv",
+      "bytes": 378727,
+      "sha256": "2f762dcfad968feba6fb47848d44eb77e60e31220cfd995a7a1457de5614c761",
+      "retrieved_at_utc": "2026-11-24T22:23:26.619168+00:00"
+    },
+    {
+      "file": "S104_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S104_votes.csv",
+      "bytes": 2548007,
+      "sha256": "b27f4654a863a4258ab61419c7331d9898cde53ad588fe24c63694586aed2c11",
+      "retrieved_at_utc": "2026-11-24T22:23:28.279819+00:00"
+    },
+    {
+      "file": "S104_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S104_members.csv",
+      "bytes": 13300,
+      "sha256": "a43551e1aa9cbe3cddd5634844ac8be8f0dc08cd40c4c8fdc091b6b887c6d287",
+      "retrieved_at_utc": "2026-11-24T22:23:26.499958+00:00"
+    },
+    {
+      "file": "S104_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S104_rollcalls.csv",
+      "bytes": 465170,
+      "sha256": "78ea381039a6e0b40f281f40067ef891ed5f0cbaf9d15cf327474b373dbe0ce9",
+      "retrieved_at_utc": "2026-11-24T22:23:26.950826+00:00"
+    },
+    {
+      "file": "S105_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S105_votes.csv",
+      "bytes": 1675142,
+      "sha256": "6acdaac63a8dfb5cb0ca9f417848d65454af38eebeecf879ef4b0038ef3792af",
+      "retrieved_at_utc": "2026-11-24T22:23:27.218342+00:00"
+    },
+    {
+      "file": "S105_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S105_members.csv",
+      "bytes": 12883,
+      "sha256": "c30da1a1dc486788a8b61ad6706948907233fdf0250d3acc406bd1ee6cb64ae1",
+      "retrieved_at_utc": "2026-11-24T22:23:26.886701+00:00"
+    },
+    {
+      "file": "S105_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S105_rollcalls.csv",
+      "bytes": 281769,
+      "sha256": "c162586a64d2d168ad419f715c91cea81c137eeb94c0f1fc76b93b7aca20948a",
+      "retrieved_at_utc": "2026-11-24T22:23:27.367398+00:00"
+    },
+    {
+      "file": "S106_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S106_votes.csv",
+      "bytes": 1844524,
+      "sha256": "41bfe08a07459adcbfc496091ec4378203a58111d8177337548d007e7102c226",
+      "retrieved_at_utc": "2026-11-24T22:23:27.633439+00:00"
+    },
+    {
+      "file": "S106_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S106_members.csv",
+      "bytes": 13095,
+      "sha256": "2928cefe2a6c508b3970347d15878173ec29d3244ddbb59b33ce793f24390725",
+      "retrieved_at_utc": "2026-11-24T22:23:27.470184+00:00"
+    },
+    {
+      "file": "S106_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S106_rollcalls.csv",
+      "bytes": 175584,
+      "sha256": "7e9b10f397ad82c86f5befba8509824d3768eaaeb99dcc2913f37fb826d8cd8d",
+      "retrieved_at_utc": "2026-11-24T22:23:27.839367+00:00"
+    },
+    {
+      "file": "S107_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S107_votes.csv",
+      "bytes": 1713939,
+      "sha256": "3acd898fec6aacb99a0bfb2bfd8ce1e3cfdd916ac9492092a26e835829074a50",
+      "retrieved_at_utc": "2026-11-24T22:23:28.582976+00:00"
+    },
+    {
+      "file": "S107_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S107_members.csv",
+      "bytes": 13038,
+      "sha256": "00caefea81a215f269cc1463da11ab6942cf9946251522cca12c7f68f104f9d7",
+      "retrieved_at_utc": "2026-11-24T22:23:27.893631+00:00"
+    },
+    {
+      "file": "S107_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S107_rollcalls.csv",
+      "bytes": 156287,
+      "sha256": "0bd07e01071a56d42a7ca0f5ee86c0d02f17686d47bc28c2f1e3ba254b70a0b1",
+      "retrieved_at_utc": "2026-11-24T22:23:28.301635+00:00"
+    },
+    {
+      "file": "S108_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S108_votes.csv",
+      "bytes": 1848449,
+      "sha256": "6661ce124ecd365c3cd98f6f2c8754c899225663505e7ca2331c9dc5bd18425f",
+      "retrieved_at_utc": "2026-11-24T22:23:29.188732+00:00"
+    },
+    {
+      "file": "S108_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S108_members.csv",
+      "bytes": 12730,
+      "sha256": "3e5cb76c78dcbd25da6b3332b9f1205999a755ad78d45b68a1598fa675719215",
+      "retrieved_at_utc": "2026-11-24T22:23:28.550648+00:00"
+    },
+    {
+      "file": "S108_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S108_rollcalls.csv",
+      "bytes": 170747,
+      "sha256": "e0e30caca837747b2995bdb0d8491ff34e238bfc3221565932b3cd795c5aee2e",
+      "retrieved_at_utc": "2026-11-24T22:23:28.703344+00:00"
+    },
+    {
+      "file": "S109_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S109_votes.csv",
+      "bytes": 1773916,
+      "sha256": "bf691d55be6498f5ec2beba96c748c05acc804e14888dd1b2576c2d0a70f068e",
+      "retrieved_at_utc": "2026-11-24T22:23:29.206278+00:00"
+    },
+    {
+      "file": "S109_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S109_members.csv",
+      "bytes": 12841,
+      "sha256": "69fe6edbd6b86014ccbc7e03bd6906e85d18f97c9f1e4331073bcbd5272684b9",
+      "retrieved_at_utc": "2026-11-24T22:23:28.842723+00:00"
+    },
+    {
+      "file": "S109_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S109_rollcalls.csv",
+      "bytes": 166753,
+      "sha256": "79b3bed53c8018c67e50f0b5ec7745e44a8732828aa48d1cbff7daad0c878675",
+      "retrieved_at_utc": "2026-11-24T22:23:29.088285+00:00"
+    },
+    {
+      "file": "S110_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S110_votes.csv",
+      "bytes": 1813140,
+      "sha256": "b6763596d3f11bbc257b2e238f38bd1abd5b5df5426dde77e2574c75fe854db8",
+      "retrieved_at_utc": "2026-11-24T22:23:29.502951+00:00"
+    },
+    {
+      "file": "S110_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S110_members.csv",
+      "bytes": 13139,
+      "sha256": "9b80f463f296a00b5556268dc7ee2e29ace894bda52388fc6537c6805b7dd3ad",
+      "retrieved_at_utc": "2026-11-24T22:23:29.347279+00:00"
+    },
+    {
+      "file": "S110_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S110_rollcalls.csv",
+      "bytes": 170931,
+      "sha256": "abe1f6bf1c2773bc92674f6993879cb7978b877402605f07d174ef04b034166d",
+      "retrieved_at_utc": "2026-11-24T22:23:29.591362+00:00"
+    },
+    {
+      "file": "S111_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S111_votes.csv",
+      "bytes": 1934256,
+      "sha256": "4b0fbfd742ef1a28095614ba87b72430822ec95f529a88e16a61c011aebc81a2",
+      "retrieved_at_utc": "2026-11-24T22:23:29.918482+00:00"
+    },
+    {
+      "file": "S111_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S111_members.csv",
+      "bytes": 14043,
+      "sha256": "7f822a24645bf93d1ece1d9a93c1d0d9bc6b821f99698b1a93c5673938575018",
+      "retrieved_at_utc": "2026-11-24T22:23:29.607815+00:00"
+    },
+    {
+      "file": "S111_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S111_rollcalls.csv",
+      "bytes": 181330,
+      "sha256": "eac2458a84ea668925a39bdfbed8f0b2b7f6d45d0f10ff920a1f22558c2381c3",
+      "retrieved_at_utc": "2026-11-24T22:23:29.902798+00:00"
+    },
+    {
+      "file": "S112_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S112_votes.csv",
+      "bytes": 1342797,
+      "sha256": "56d7f8f9ed1179bbe88693e99e0a3db8993896e0cb4ce36834b95f1cc450a66e",
+      "retrieved_at_utc": "2026-11-24T22:23:31.358382+00:00"
+    },
+    {
+      "file": "S112_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S112_members.csv",
+      "bytes": 12708,
+      "sha256": "d95d236f07add1e2658c9968030dc872fdfd84aed35bed853e37223a39c48aff",
+      "retrieved_at_utc": "2026-11-24T22:23:29.874308+00:00"
+    },
+    {
+      "file": "S112_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S112_rollcalls.csv",
+      "bytes": 121350,
+      "sha256": "9611d6096c14aac58e04c5c57262fb86370739cf2bb43a05f41d8c60ade36fa1",
+      "retrieved_at_utc": "2026-11-24T22:23:30.246468+00:00"
+    },
+    {
+      "file": "S113_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S113_votes.csv",
+      "bytes": 1827400,
+      "sha256": "1fc02d4a11120f7e336ba7dd2725fa52e4d50ec237590d3d6681c62cecd21172",
+      "retrieved_at_utc": "2026-11-24T22:23:30.558038+00:00"
+    },
+    {
+      "file": "S113_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S113_members.csv",
+      "bytes": 12981,
+      "sha256": "195f832d6b0056a91b4a1542b96a355f61ad46cb8e66ee345867c4b2bed6d636",
+      "retrieved_at_utc": "2026-11-24T22:23:30.166809+00:00"
+    },
+    {
+      "file": "S113_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S113_rollcalls.csv",
+      "bytes": 165617,
+      "sha256": "c80571cbbecaa68663c5d8d370761b49c23dab9455d251a7415ae16472403005",
+      "retrieved_at_utc": "2026-11-24T22:23:30.625111+00:00"
+    },
+    {
+      "file": "S114_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S114_votes.csv",
+      "bytes": 1474354,
+      "sha256": "18c204dc27c340e87bc14081c058b70b7cba0aaa0cfb334fd15e12462aec19d9",
+      "retrieved_at_utc": "2026-11-24T22:23:30.851731+00:00"
+    },
+    {
+      "file": "S114_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S114_members.csv",
+      "bytes": 12429,
+      "sha256": "56177d501e11ea6f96dc1ab66a39ac0368c1777867c2e7ecf8eb669e637505ec",
+      "retrieved_at_utc": "2026-11-24T22:23:30.822023+00:00"
+    },
+    {
+      "file": "S114_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S114_rollcalls.csv",
+      "bytes": 134056,
+      "sha256": "5aff2e20e245c2b64a2440ba1b7c56a02404e8a54ea45c3f54ed4b0db55b77be",
+      "retrieved_at_utc": "2026-11-24T22:23:31.013273+00:00"
+    },
+    {
+      "file": "S115_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S115_votes.csv",
+      "bytes": 1670475,
+      "sha256": "82c345e43f026fce82dace1daa12ef2ba231f412ea86410c68f7c006f5f33d28",
+      "retrieved_at_utc": "2026-11-24T22:23:31.468714+00:00"
+    },
+    {
+      "file": "S115_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S115_members.csv",
+      "bytes": 13442,
+      "sha256": "f254db94971ab6fbdc533a0c0387b7e7861eccf2e50e35417919f0146cec2f4b",
+      "retrieved_at_utc": "2026-11-24T22:23:31.101251+00:00"
+    },
+    {
+      "file": "S115_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S115_rollcalls.csv",
+      "bytes": 150945,
+      "sha256": "5a90f14cb003e4184d82dc0b7110c1d1b58149fb86145c775954e0f9e845c901",
+      "retrieved_at_utc": "2026-11-24T22:23:31.413117+00:00"
+    },
+    {
+      "file": "S116_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S116_votes.csv",
+      "bytes": 2026453,
+      "sha256": "cb71988576a021b10691565169882b40285e837ab78f323395a07a27f5ae9a90",
+      "retrieved_at_utc": "2026-11-24T22:23:31.767904+00:00"
+    },
+    {
+      "file": "S116_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S116_members.csv",
+      "bytes": 13040,
+      "sha256": "c7e0912e7bec62d5f0b743d9772e071caa38163c177dbdbeaea01ff9acc3c6ee",
+      "retrieved_at_utc": "2026-11-24T22:23:31.723798+00:00"
+    },
+    {
+      "file": "S116_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S116_rollcalls.csv",
+      "bytes": 182227,
+      "sha256": "611e1beb98fdd02d132545512d775a0ce1675e02af94515b57a4eba6f59bcaf8",
+      "retrieved_at_utc": "2026-11-24T22:23:31.830492+00:00"
+    },
+    {
+      "file": "S117_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S117_votes.csv",
+      "bytes": 2684245,
+      "sha256": "94521d32cc47a5bc1ac0375371def3f4c29919b23cb2be0029294883a0a35122",
+      "retrieved_at_utc": "2026-11-24T22:23:32.197127+00:00"
+    },
+    {
+      "file": "S117_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S117_members.csv",
+      "bytes": 13188,
+      "sha256": "2342827c9bac7ec3fb7acfacf7154b739510e24b8477f8d26f0722a4c819f446",
+      "retrieved_at_utc": "2026-11-24T22:23:31.989780+00:00"
+    },
+    {
+      "file": "S117_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S117_rollcalls.csv",
+      "bytes": 230943,
+      "sha256": "7a794920c89d25d44933a2f3f26c9d4db2f7007a574cd14e3a787a5be311362e",
+      "retrieved_at_utc": "2026-11-24T22:23:32.228716+00:00"
+    },
+    {
+      "file": "S118_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S118_votes.csv",
+      "bytes": 1950162,
+      "sha256": "5822e42e2c25ebf43e131dea1c48feac0d7dc08beb81a76da1dc382c4eb60014",
+      "retrieved_at_utc": "2026-11-24T22:23:32.517119+00:00"
+    },
+    {
+      "file": "S118_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S118_members.csv",
+      "bytes": 12798,
+      "sha256": "90d87f952c8cb07909e7bc33b06631a58676d4ad3efef24f32f29efed8e0997c",
+      "retrieved_at_utc": "2026-11-24T22:23:32.267323+00:00"
+    },
+    {
+      "file": "S118_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S118_rollcalls.csv",
+      "bytes": 171939,
+      "sha256": "a5e587407ad1b3d03df29a584e723604a80df4aa8d4c10e67bce2b2d3ecfa173",
+      "retrieved_at_utc": "2026-11-24T22:23:32.590035+00:00"
+    },
+    {
+      "file": "S119_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S119_votes.csv",
+      "bytes": 2673380,
+      "sha256": "2388575bfac9830a2588c410e9cc8e631cef0d36f08701e05bea61aa3425d2bb",
+      "retrieved_at_utc": "2026-11-24T22:23:32.945900+00:00"
+    },
+    {
+      "file": "S119_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S119_members.csv",
+      "bytes": 12816,
+      "sha256": "6d27b20a08bc9d94801ad2b9bf38b1293740583b1a11077f88476cf5ce3a49c4",
+      "retrieved_at_utc": "2026-11-24T22:23:32.534188+00:00"
+    },
+    {
+      "file": "S119_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S119_rollcalls.csv",
+      "bytes": 338061,
+      "sha256": "498b615871332498d890f5a438fbe94b154a35fc1776b3ad2a386a53f85f40b9",
+      "retrieved_at_utc": "2026-11-24T22:23:33.110534+00:00"
+    }
+  ]
+}

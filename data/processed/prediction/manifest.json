@@ -1,0 +1,50 @@
+{
+  "congress": 119,
+  "chamber": "Senate",
+  "as_of": "2026-11-24",
+  "embedding_history_through": "2025-05-06",
+  "history_rollcalls_retained": 234,
+  "members_retained": 100,
+  "history_top2_explained_variance": 0.8844814139220446,
+  "selected_general_model": "rbf_svm_approx",
+  "split_rollcalls": {
+    "purged_repeat_bill": 20,
+    "test": 48,
+    "train": 215,
+    "validation": 80
+  },
+  "random_seed": 42,
+  "sklearn_version": "1.9.1",
+  "source_manifest_sha256": "598e43756ae462546f4ecfd7a4d6464137f211baebe788e3cc2a2d3b9db9208f",
+  "limitations": [
+    "Known historical senator cohort only",
+    "Snapshot descriptions may be retrospective; not an archived real-time forecast",
+    "Keyword policy tags are unvalidated and do not encode policy direction",
+    "No uncertainty intervals; votes within a bill are dependent",
+    "No outcome fields, vote counts, or NOMINATE scores are predictors",
+    "Related bills with different IDs can remain across splits"
+  ],
+  "source_files": [
+    {
+      "file": "S119_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S119_votes.csv",
+      "bytes": 2673380,
+      "sha256": "2388575bfac9830a2588c410e9cc8e631cef0d36f08701e05bea61aa3425d2bb",
+      "retrieved_at_utc": "2026-11-24T22:23:32.945900+00:00"
+    },
+    {
+      "file": "S119_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S119_members.csv",
+      "bytes": 12816,
+      "sha256": "6d27b20a08bc9d94801ad2b9bf38b1293740583b1a11077f88476cf5ce3a49c4",
+      "retrieved_at_utc": "2026-11-24T22:23:32.534188+00:00"
+    },
+    {
+      "file": "S119_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S119_rollcalls.csv",
+      "bytes": 338061,
+      "sha256": "498b615871332498d890f5a438fbe94b154a35fc1776b3ad2a386a53f85f40b9",
+      "retrieved_at_utc": "2026-11-24T22:23:33.110534+00:00"
+    }
+  ]
+}
