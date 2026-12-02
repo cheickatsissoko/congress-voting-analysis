@@ -220,7 +220,9 @@ def plot_coverage(coverage,directory,latest):
     fig,ax=plt.subplots(figsize=(11,7),layout='constrained')
     ax.barh(data.issue,data.eligible_candidates,color='#217f85',label='Substantive candidates (not all reviewed)')
     for i,n in enumerate(data.eligible_candidates):ax.text(n+.4,i,str(n),va='center',fontsize=9)
-    ax.set(xlabel='Number of screened roll calls',title='Current Senate issue coverage: evidence before prediction')
+    ax.set(xlabel='Substantive candidate roll calls (not all reviewed)',
+           xlim=(0,float(data.eligible_candidates.max())+1.3),
+           title='Current Senate issue coverage: evidence before prediction')
     fig.supxlabel(f'119th Congress · Voteview through {latest} · Keywords can miss relevant motions · Zero is not opposition',fontsize=9)
     save_figure(fig,directory,'senate_issue_coverage')
 
