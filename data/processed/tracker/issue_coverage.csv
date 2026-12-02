@@ -1,0 +1,43 @@
+issue_id,issue,period,screened_motions,eligible_candidates,distinct_bill_groups,reviewed_motions,procedural,nominations_excluded
+cannabis,Cannabis legalization and regulation,history_2009_onward,1,0,0,0,1,0
+cannabis,Cannabis legalization and regulation,current_congress,0,0,0,0,0,0
+cannabis,Cannabis legalization and regulation,lame_duck_2026,0,0,0,0,0,0
+marriage,Marriage equality,history_2009_onward,4,1,1,1,3,0
+marriage,Marriage equality,current_congress,0,0,0,0,0,0
+marriage,Marriage equality,lame_duck_2026,0,0,0,0,0,0
+healthcare,Healthcare access and affordability,history_2009_onward,188,59,35,2,50,8
+healthcare,Healthcare access and affordability,current_congress,30,5,4,0,6,2
+healthcare,Healthcare access and affordability,lame_duck_2026,0,0,0,0,0,0
+justice,Police and criminal-justice reform,history_2009_onward,39,12,9,1,9,5
+justice,Police and criminal-justice reform,current_congress,8,3,2,0,0,2
+justice,Police and criminal-justice reform,lame_duck_2026,0,0,0,0,0,0
+guns,Gun laws and firearm safety,history_2009_onward,34,13,8,1,8,7
+guns,Gun laws and firearm safety,current_congress,3,1,1,0,0,2
+guns,Gun laws and firearm safety,lame_duck_2026,0,0,0,0,0,0
+reproductive,Abortion and reproductive rights,history_2009_onward,28,4,3,0,15,0
+reproductive,Abortion and reproductive rights,current_congress,6,1,1,0,3,0
+reproductive,Abortion and reproductive rights,lame_duck_2026,0,0,0,0,0,0
+immigration,"Immigration, asylum and borders",history_2009_onward,67,21,11,0,21,8
+immigration,"Immigration, asylum and borders",current_congress,19,5,3,0,6,2
+immigration,"Immigration, asylum and borders",lame_duck_2026,0,0,0,0,0,0
+climate,"Climate, energy and environment",history_2009_onward,154,54,34,1,28,47
+climate,"Climate, energy and environment",current_congress,42,10,9,0,14,18
+climate,"Climate, energy and environment",lame_duck_2026,0,0,0,0,0,0
+democracy,Voting rights and election rules,history_2009_onward,30,1,1,0,14,7
+democracy,Voting rights and election rules,current_congress,5,0,0,0,2,0
+democracy,Voting rights and election rules,lame_duck_2026,0,0,0,0,0,0
+tax,Taxes and economic distribution,history_2009_onward,320,106,52,1,81,23
+tax,Taxes and economic distribution,current_congress,28,6,6,0,11,2
+tax,Taxes and economic distribution,lame_duck_2026,5,1,1,0,3,0
+labor,Labor rights and wages,history_2009_onward,52,7,7,0,5,37
+labor,Labor rights and wages,current_congress,6,1,1,0,0,4
+labor,Labor rights and wages,lame_duck_2026,0,0,0,0,0,0
+education,Education and student debt,history_2009_onward,39,21,12,0,10,2
+education,Education and student debt,current_congress,5,1,1,0,2,2
+education,Education and student debt,lame_duck_2026,0,0,0,0,0,0
+military,Military action and war powers,history_2009_onward,88,36,18,0,20,3
+military,Military action and war powers,current_congress,23,1,1,0,3,0
+military,Military action and war powers,lame_duck_2026,1,0,0,0,0,0
+retirement,Social Security and retirement,history_2009_onward,63,19,16,0,11,15
+retirement,Social Security and retirement,current_congress,9,2,1,0,0,6
+retirement,Social Security and retirement,lame_duck_2026,0,0,0,0,0,0

@@ -1,0 +1,101 @@
+bioguide_id,name,state,current_party,senate_class,website,covered_in_current_voteview,has_covered_senate_history
+S001198,Dan Sullivan,AK,R,Class II,https://www.sullivan.senate.gov,True,True
+M001153,Lisa Murkowski,AK,R,Class III,https://www.murkowski.senate.gov/,True,True
+B001319,Katie Boyd Britt,AL,R,Class III,https://www.britt.senate.gov/,True,True
+T000278,Tommy Tuberville,AL,R,Class II,https://www.tuberville.senate.gov,True,True
+B001236,John Boozman,AR,R,Class III,https://www.boozman.senate.gov/,True,True
+C001095,Tom Cotton,AR,R,Class II,https://www.cotton.senate.gov,True,True
+K000377,Mark Kelly,AZ,D,Class III,https://www.kelly.senate.gov,True,True
+G000574,Ruben Gallego,AZ,D,Class I,https://www.gallego.senate.gov/,True,True
+S001150,Adam B. Schiff,CA,D,Class I,https://www.schiff.senate.gov,True,True
+P000145,Alex Padilla,CA,D,Class III,https://www.padilla.senate.gov,True,True
+H000273,John W. Hickenlooper,CO,D,Class II,https://www.hickenlooper.senate.gov,True,True
+B001267,Michael F. Bennet,CO,D,Class III,https://www.bennet.senate.gov,True,True
+M001169,Christopher Murphy,CT,D,Class I,https://www.murphy.senate.gov/,True,True
+B001277,Richard Blumenthal,CT,D,Class III,https://www.blumenthal.senate.gov,True,True
+C001088,Christopher A. Coons,DE,D,Class II,https://www.coons.senate.gov/,True,True
+B001303,Lisa Blunt Rochester,DE,D,Class I,https://www.bluntrochester.senate.gov/,True,True
+M001244,Ashley Moody,FL,R,Class III,https://www.moody.senate.gov,True,True
+S001217,Rick Scott,FL,R,Class I,https://www.rickscott.senate.gov/,True,True
+O000174,Jon Ossoff,GA,D,Class II,https://www.ossoff.senate.gov,True,True
+W000790,Raphael G. Warnock,GA,D,Class III,https://www.warnock.senate.gov,True,True
+S001194,Brian Schatz,HI,D,Class III,https://www.schatz.senate.gov,True,True
+H001042,Mazie K. Hirono,HI,D,Class I,https://www.hirono.senate.gov/,True,True
+G000386,Chuck Grassley,IA,R,Class III,https://www.grassley.senate.gov,True,True
+E000295,Joni Ernst,IA,R,Class II,https://www.ernst.senate.gov,True,True
+R000584,James E. Risch,ID,R,Class II,https://www.risch.senate.gov,True,True
+C000880,Mike Crapo,ID,R,Class III,https://www.crapo.senate.gov,True,True
+D000563,Richard J. Durbin,IL,D,Class II,https://www.durbin.senate.gov,True,True
+D000622,Tammy Duckworth,IL,D,Class III,https://www.duckworth.senate.gov,True,True
+B001299,Jim Banks,IN,R,Class I,https://www.banks.senate.gov/,True,True
+Y000064,Todd Young,IN,R,Class III,https://www.young.senate.gov,True,True
+M000934,Jerry Moran,KS,R,Class III,https://www.moran.senate.gov,True,True
+M001198,Roger Marshall,KS,R,Class II,https://www.marshall.senate.gov,True,True
+M000355,Mitch McConnell,KY,R,Class II,https://www.mcconnell.senate.gov/,True,True
+P000603,Rand Paul,KY,R,Class III,https://www.paul.senate.gov,True,True
+C001075,Bill Cassidy,LA,R,Class II,https://www.cassidy.senate.gov,True,True
+K000393,John Kennedy,LA,R,Class III,https://www.kennedy.senate.gov,True,True
+M000133,Edward J. Markey,MA,D,Class II,https://www.markey.senate.gov,True,True
+W000817,Elizabeth Warren,MA,D,Class I,https://www.warren.senate.gov,True,True
+A000382,Angela D. Alsobrooks,MD,D,Class I,https://alsobrooks.senate.gov/,True,True
+V000128,Chris Van Hollen,MD,D,Class III,https://www.vanhollen.senate.gov,True,True
+K000383,"Angus S., Jr. King",ME,I,Class I,https://www.king.senate.gov/,True,True
+C001035,Susan M. Collins,ME,R,Class II,https://www.collins.senate.gov,True,True
+S001208,Elissa Slotkin,MI,D,Class I,https://www.slotkin.senate.gov/,True,True
+P000595,Gary C. Peters,MI,D,Class II,https://www.peters.senate.gov,True,True
+K000367,Amy Klobuchar,MN,D,Class I,https://www.klobuchar.senate.gov/,True,True
+S001203,Tina Smith,MN,D,Class II,https://www.smith.senate.gov,True,True
+S001227,Eric Schmitt,MO,R,Class III,https://www.schmitt.senate.gov/,True,True
+H001089,Josh Hawley,MO,R,Class I,https://www.hawley.senate.gov,True,True
+H001079,Cindy Hyde-Smith,MS,R,Class II,https://www.hydesmith.senate.gov/,True,True
+W000437,Roger F. Wicker,MS,R,Class I,https://www.wicker.senate.gov,True,True
+D000618,Steve Daines,MT,R,Class II,https://www.daines.senate.gov,True,True
+S001232,Tim Sheehy,MT,R,Class I,https://www.sheehy.senate.gov/,True,True
+B001305,Ted Budd,NC,R,Class III,https://www.budd.senate.gov/,True,True
+T000476,Thom Tillis,NC,R,Class II,https://www.tillis.senate.gov,True,True
+H001061,John Hoeven,ND,R,Class III,https://www.hoeven.senate.gov,True,True
+C001096,Kevin Cramer,ND,R,Class I,https://www.cramer.senate.gov,True,True
+F000463,Deb Fischer,NE,R,Class I,https://www.fischer.senate.gov,True,True
+R000618,Pete Ricketts,NE,R,Class II,https://www.ricketts.senate.gov,True,True
+S001181,Jeanne Shaheen,NH,D,Class II,https://www.shaheen.senate.gov,True,True
+H001076,Margaret Wood Hassan,NH,D,Class III,https://www.hassan.senate.gov,True,True
+K000394,Andy Kim,NJ,D,Class I,https://www.kim.senate.gov/,True,True
+B001288,Cory A. Booker,NJ,D,Class II,https://www.booker.senate.gov,True,True
+L000570,Ben Ray Luján,NM,D,Class II,https://www.lujan.senate.gov,True,True
+H001046,Martin Heinrich,NM,D,Class I,https://www.heinrich.senate.gov/,True,True
+C001113,Catherine Cortez Masto,NV,D,Class III,https://www.cortezmasto.senate.gov,True,True
+R000608,Jacky Rosen,NV,D,Class I,https://www.rosen.senate.gov,True,True
+S000148,Charles E. Schumer,NY,D,Class III,https://www.schumer.senate.gov/,True,True
+G000555,Kirsten E. Gillibrand,NY,D,Class I,https://www.gillibrand.senate.gov,True,True
+M001242,Bernie Moreno,OH,R,Class I,https://www.moreno.senate.gov,True,True
+H001104,Jon Husted,OH,R,Class III,https://www.husted.senate.gov/,True,True
+L000575,James Lankford,OK,R,Class III,https://www.lankford.senate.gov,True,True
+H001082,Kevin Hern,OK,R,Class II,https://www.hern.senate.gov/,False,False
+M001176,Jeff Merkley,OR,D,Class II,https://www.merkley.senate.gov,True,True
+W000779,Ron Wyden,OR,D,Class III,https://www.wyden.senate.gov/,True,True
+M001243,David McCormick,PA,R,Class I,https://mccormick.senate.gov/,True,True
+F000479,John Fetterman,PA,D,Class III,https://www.fetterman.senate.gov/,True,True
+R000122,Jack Reed,RI,D,Class II,https://www.reed.senate.gov/,True,True
+W000802,Sheldon Whitehouse,RI,D,Class I,https://www.whitehouse.senate.gov/,True,True
+G000608,Darline Graham,SC,R,Class II,https://www.dgraham.senate.gov/,True,True
+S001184,Tim Scott,SC,R,Class III,https://www.scott.senate.gov/,True,True
+T000250,John Thune,SD,R,Class III,https://www.thune.senate.gov/,True,True
+R000605,Mike Rounds,SD,R,Class II,https://www.rounds.senate.gov,True,True
+H000601,Bill Hagerty,TN,R,Class II,https://www.hagerty.senate.gov,True,True
+B001243,Marsha Blackburn,TN,R,Class I,https://www.blackburn.senate.gov,True,True
+C001056,John Cornyn,TX,R,Class II,https://www.cornyn.senate.gov/,True,True
+C001098,Ted Cruz,TX,R,Class I,https://www.cruz.senate.gov,True,True
+C001114,John R. Curtis,UT,R,Class I,https://www.curtis.senate.gov/,True,True
+L000577,Mike Lee,UT,R,Class III,https://www.lee.senate.gov/,True,True
+W000805,Mark R. Warner,VA,D,Class II,https://www.warner.senate.gov,True,True
+K000384,Tim Kaine,VA,D,Class I,https://www.kaine.senate.gov/,True,True
+S000033,Bernard Sanders,VT,I,Class I,https://www.sanders.senate.gov/,True,True
+W000800,Peter Welch,VT,D,Class III,https://www.welch.senate.gov/,True,True
+C000127,Maria Cantwell,WA,D,Class I,https://www.cantwell.senate.gov,True,True
+M001111,Patty Murray,WA,D,Class III,https://www.murray.senate.gov/,True,True
+J000293,Ron Johnson,WI,R,Class III,https://www.ronjohnson.senate.gov/,True,True
+B001230,Tammy Baldwin,WI,D,Class I,https://www.baldwin.senate.gov/,True,True
+J000312,James C. Justice,WV,R,Class I,https://www.justice.senate.gov/,True,True
+C001047,Shelley Moore Capito,WV,R,Class II,https://www.capito.senate.gov,True,True
+L000571,Cynthia M. Lummis,WY,R,Class II,https://www.lummis.senate.gov,True,True
+B001261,John Barrasso,WY,R,Class I,https://www.barrasso.senate.gov,True,True

@@ -68,3 +68,26 @@ The original November 24 data snapshot was reused without refreshing votes.
 - The official Swedish 2024/25 bulk archive was actually downloaded and audited:
   228,944 records, 371 distinct member IDs and 656 roll calls; no duplicate keys.
   No Swedish predictive model or motion-text join has been completed.
+
+## Current-senator issue tracker — December 2, 2026
+
+- Refetched current Senate Voteview files and the official Senate XML roster into
+  a separate cache. Voteview still ends November 20; roster freshness is displayed
+  independently. All 100 current senators remain visible, including the unmatched
+  Kevin Hern record. Historical joins use Bioguide IDs.
+- Screened 989 issue-matching motions across Congresses 111–119, retaining types
+  and exclusions in the audit. Fourteen issues and three periods yield 4,200
+  senator/issue summaries, including zero evidence. Five reviewed examples produce
+  500 explicit senator/example records with official links.
+- The original modeling sample sizes were recomputed from observed choices and
+  the frozen split files: 21,064 train, 7,754 validation and 4,560 test choices.
+- All 29 tests pass. Added checks cover nomination exclusion, procedural versus
+  substantive context, nonbinding signals, peer-majority ties/self-exclusion,
+  nonvoting semantics and motion-level annotation boundaries.
+- All six code cells in the current-senator notebook executed successfully with
+  no error outputs.
+- An isolated headless Chrome session exercised report filters, reviewed marriage
+  evidence, an unmatched current senator, empty cannabis coverage and local follow
+  controls. Desktop/mobile renders were inspected. No live browser profile was used.
+- No standalone 14-issue forecasting model was trained; the readiness audit shows
+  insufficient coverage under the stricter screen.

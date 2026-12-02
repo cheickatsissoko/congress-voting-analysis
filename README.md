@@ -66,6 +66,43 @@ The cached source data are required for fitting; readers can inspect all publish
 figures and tables without them. The main SVD/PCA pipeline does not automatically
 retrain this separate prediction pilot.
 
+## Current-senator issue tracker
+
+[Open the interactive report](reports/senator_issue_tracker.html) — download the HTML
+file and open it in a browser; GitHub's code preview does not run its controls.
+[Executed evidence notebook](notebooks/04_current_senator_issue_tracker.ipynb) ·
+[Methods and issue definitions](docs/senator-tracker.md)
+
+Follow the **current serving Senate roster** across 14 policy areas, with
+senator/issue/time filters, source-linked motions, reviewed historical examples,
+coverage counts, historical party departures and a browser-local follow list.
+The report distinguishes direct substantive candidates from procedure, nominations
+and nonbinding signals. Raw Yea percentages are not interpreted as issue support.
+
+Roster checked **December 2, 2026**; a fresh Voteview download still ends on
+**November 20**. Kevin Hern is listed by the Senate but has no matched Senate record
+in these files. No predecessor's votes are assigned to a successor. Historical
+coverage begins in 2009; five illustrative motions have reviewed policy direction.
+
+The original prediction pilot used **215 roll calls / 21,064 observed choices for
+training**, 80 / 7,754 for validation and 48 / 4,560 for testing, plus 234 earlier
+roll calls for the PCA map. This tracker adds an evidence and eligibility audit;
+it does not claim a validated 14-issue prediction model. Under the stricter screen,
+current cannabis and marriage-equality coverage is empty. The 2022 Respect for
+Marriage Act still provides a dated individual voting record for many current
+senators. Missing records are not opposition.
+
+![Current issue evidence coverage](reports/figures/senate_issue_coverage.png)
+
+To refresh this separate tracker snapshot:
+
+```bash
+python -m congress_svd.issue_tracker --as-of 2026-12-02 --refresh
+```
+
+Use the actual new retrieval date for future refreshes. This implementation is
+scoped to the 119th Congress. It does not schedule alerts or automatic monitoring.
+
 ## Open the analysis
 
 - [Executed PCA notebook](notebooks/02_pca_comparison.ipynb) and

@@ -1,0 +1,79 @@
+[
+  {
+    "congress": 111,
+    "rollnumber": 396,
+    "issue_ids": [
+      "healthcare"
+    ],
+    "title": "Affordable Care Act: Senate passage",
+    "yea_meaning": "Pass the Affordable Care Act; this is not a Medicare-for-All vote",
+    "session": 1,
+    "clerk_rollnumber": 396,
+    "bill_number": "HR3590",
+    "review_date": "2026-12-02",
+    "review_basis": "Official Senate roll-call question and bill context checked; annotation applies only to this motion",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1111/vote_111_1_00396.htm"
+  },
+  {
+    "congress": 115,
+    "rollnumber": 596,
+    "issue_ids": [
+      "justice"
+    ],
+    "title": "First Step Act: concurrence",
+    "yea_meaning": "Concur in the First Step Act sentencing/prison reform package",
+    "session": 2,
+    "clerk_rollnumber": 271,
+    "bill_number": "S756",
+    "review_date": "2026-12-02",
+    "review_basis": "Official Senate roll-call question and bill context checked; annotation applies only to this motion",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00271.htm"
+  },
+  {
+    "congress": 117,
+    "rollnumber": 770,
+    "issue_ids": [
+      "guns"
+    ],
+    "title": "Bipartisan Safer Communities Act: concurrence",
+    "yea_meaning": "Concur in the gun-safety package; not a vote for every firearm restriction",
+    "session": 2,
+    "clerk_rollnumber": 242,
+    "bill_number": "S2938",
+    "review_date": "2026-12-02",
+    "review_basis": "Official Senate roll-call question and bill context checked; annotation applies only to this motion",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00242.htm"
+  },
+  {
+    "congress": 117,
+    "rollnumber": 890,
+    "issue_ids": [
+      "marriage"
+    ],
+    "title": "Respect for Marriage Act: passage",
+    "yea_meaning": "Pass federal recognition protections for same-sex and interracial marriages",
+    "session": 2,
+    "clerk_rollnumber": 362,
+    "bill_number": "HR8404",
+    "review_date": "2026-12-02",
+    "review_basis": "Official Senate roll-call question and bill context checked; annotation applies only to this motion",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00362.htm"
+  },
+  {
+    "congress": 117,
+    "rollnumber": 853,
+    "issue_ids": [
+      "healthcare",
+      "climate",
+      "tax"
+    ],
+    "title": "Inflation Reduction Act: passage",
+    "yea_meaning": "Pass the combined climate, healthcare and tax package; components cannot be isolated",
+    "session": 2,
+    "clerk_rollnumber": 325,
+    "bill_number": "HR5376",
+    "review_date": "2026-12-02",
+    "review_basis": "Official Senate roll-call question and bill context checked; annotation applies only to this motion",
+    "source_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00325.htm"
+  }
+]

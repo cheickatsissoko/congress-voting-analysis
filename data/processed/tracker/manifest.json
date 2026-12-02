@@ -1,0 +1,228 @@
+{
+  "as_of": "2026-12-02",
+  "roster_source": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+  "current_senators": 100,
+  "latest_voteview_date": "2026-11-20",
+  "history_start": "2009-01-01",
+  "unmatched_current_senators": [
+    {
+      "name": "Kevin Hern",
+      "bioguide_id": "H001082"
+    }
+  ],
+  "issues": 14,
+  "reviewed_examples": 5,
+  "screened_motions": 989,
+  "current_congress_rollcalls": 938,
+  "lame_duck_rollcalls": 23,
+  "sources": [
+    {
+      "file": "S119_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S119_votes.csv",
+      "sha256": "2388575bfac9830a2588c410e9cc8e631cef0d36f08701e05bea61aa3425d2bb",
+      "bytes": 2673380,
+      "retrieved_at_utc": "2026-12-02T20:23:24.774268+00:00"
+    },
+    {
+      "file": "S119_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S119_members.csv",
+      "sha256": "6d27b20a08bc9d94801ad2b9bf38b1293740583b1a11077f88476cf5ce3a49c4",
+      "bytes": 12816,
+      "retrieved_at_utc": "2026-12-02T20:23:25.021288+00:00"
+    },
+    {
+      "file": "S119_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S119_rollcalls.csv",
+      "sha256": "498b615871332498d890f5a438fbe94b154a35fc1776b3ad2a386a53f85f40b9",
+      "bytes": 338061,
+      "retrieved_at_utc": "2026-12-02T20:23:25.460641+00:00"
+    },
+    {
+      "file": "current_senators.xml",
+      "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+      "sha256": "5d89684f3d362cd7ff1f40cc38108d744804ec809f17399e232442034190b1aa",
+      "bytes": 52625,
+      "retrieved_at_utc": "2026-12-02T20:23:25.735395+00:00"
+    },
+    {
+      "file": "S111_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S111_votes.csv",
+      "bytes": 1934256,
+      "sha256": "4b0fbfd742ef1a28095614ba87b72430822ec95f529a88e16a61c011aebc81a2",
+      "retrieved_at_utc": "2026-11-24T22:23:29.918482+00:00"
+    },
+    {
+      "file": "S111_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S111_members.csv",
+      "bytes": 14043,
+      "sha256": "7f822a24645bf93d1ece1d9a93c1d0d9bc6b821f99698b1a93c5673938575018",
+      "retrieved_at_utc": "2026-11-24T22:23:29.607815+00:00"
+    },
+    {
+      "file": "S111_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S111_rollcalls.csv",
+      "bytes": 181330,
+      "sha256": "eac2458a84ea668925a39bdfbed8f0b2b7f6d45d0f10ff920a1f22558c2381c3",
+      "retrieved_at_utc": "2026-11-24T22:23:29.902798+00:00"
+    },
+    {
+      "file": "S112_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S112_votes.csv",
+      "bytes": 1342797,
+      "sha256": "56d7f8f9ed1179bbe88693e99e0a3db8993896e0cb4ce36834b95f1cc450a66e",
+      "retrieved_at_utc": "2026-11-24T22:23:31.358382+00:00"
+    },
+    {
+      "file": "S112_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S112_members.csv",
+      "bytes": 12708,
+      "sha256": "d95d236f07add1e2658c9968030dc872fdfd84aed35bed853e37223a39c48aff",
+      "retrieved_at_utc": "2026-11-24T22:23:29.874308+00:00"
+    },
+    {
+      "file": "S112_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S112_rollcalls.csv",
+      "bytes": 121350,
+      "sha256": "9611d6096c14aac58e04c5c57262fb86370739cf2bb43a05f41d8c60ade36fa1",
+      "retrieved_at_utc": "2026-11-24T22:23:30.246468+00:00"
+    },
+    {
+      "file": "S113_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S113_votes.csv",
+      "bytes": 1827400,
+      "sha256": "1fc02d4a11120f7e336ba7dd2725fa52e4d50ec237590d3d6681c62cecd21172",
+      "retrieved_at_utc": "2026-11-24T22:23:30.558038+00:00"
+    },
+    {
+      "file": "S113_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S113_members.csv",
+      "bytes": 12981,
+      "sha256": "195f832d6b0056a91b4a1542b96a355f61ad46cb8e66ee345867c4b2bed6d636",
+      "retrieved_at_utc": "2026-11-24T22:23:30.166809+00:00"
+    },
+    {
+      "file": "S113_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S113_rollcalls.csv",
+      "bytes": 165617,
+      "sha256": "c80571cbbecaa68663c5d8d370761b49c23dab9455d251a7415ae16472403005",
+      "retrieved_at_utc": "2026-11-24T22:23:30.625111+00:00"
+    },
+    {
+      "file": "S114_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S114_votes.csv",
+      "bytes": 1474354,
+      "sha256": "18c204dc27c340e87bc14081c058b70b7cba0aaa0cfb334fd15e12462aec19d9",
+      "retrieved_at_utc": "2026-11-24T22:23:30.851731+00:00"
+    },
+    {
+      "file": "S114_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S114_members.csv",
+      "bytes": 12429,
+      "sha256": "56177d501e11ea6f96dc1ab66a39ac0368c1777867c2e7ecf8eb669e637505ec",
+      "retrieved_at_utc": "2026-11-24T22:23:30.822023+00:00"
+    },
+    {
+      "file": "S114_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S114_rollcalls.csv",
+      "bytes": 134056,
+      "sha256": "5aff2e20e245c2b64a2440ba1b7c56a02404e8a54ea45c3f54ed4b0db55b77be",
+      "retrieved_at_utc": "2026-11-24T22:23:31.013273+00:00"
+    },
+    {
+      "file": "S115_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S115_votes.csv",
+      "bytes": 1670475,
+      "sha256": "82c345e43f026fce82dace1daa12ef2ba231f412ea86410c68f7c006f5f33d28",
+      "retrieved_at_utc": "2026-11-24T22:23:31.468714+00:00"
+    },
+    {
+      "file": "S115_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S115_members.csv",
+      "bytes": 13442,
+      "sha256": "f254db94971ab6fbdc533a0c0387b7e7861eccf2e50e35417919f0146cec2f4b",
+      "retrieved_at_utc": "2026-11-24T22:23:31.101251+00:00"
+    },
+    {
+      "file": "S115_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S115_rollcalls.csv",
+      "bytes": 150945,
+      "sha256": "5a90f14cb003e4184d82dc0b7110c1d1b58149fb86145c775954e0f9e845c901",
+      "retrieved_at_utc": "2026-11-24T22:23:31.413117+00:00"
+    },
+    {
+      "file": "S116_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S116_votes.csv",
+      "bytes": 2026453,
+      "sha256": "cb71988576a021b10691565169882b40285e837ab78f323395a07a27f5ae9a90",
+      "retrieved_at_utc": "2026-11-24T22:23:31.767904+00:00"
+    },
+    {
+      "file": "S116_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S116_members.csv",
+      "bytes": 13040,
+      "sha256": "c7e0912e7bec62d5f0b743d9772e071caa38163c177dbdbeaea01ff9acc3c6ee",
+      "retrieved_at_utc": "2026-11-24T22:23:31.723798+00:00"
+    },
+    {
+      "file": "S116_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S116_rollcalls.csv",
+      "bytes": 182227,
+      "sha256": "611e1beb98fdd02d132545512d775a0ce1675e02af94515b57a4eba6f59bcaf8",
+      "retrieved_at_utc": "2026-11-24T22:23:31.830492+00:00"
+    },
+    {
+      "file": "S117_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S117_votes.csv",
+      "bytes": 2684245,
+      "sha256": "94521d32cc47a5bc1ac0375371def3f4c29919b23cb2be0029294883a0a35122",
+      "retrieved_at_utc": "2026-11-24T22:23:32.197127+00:00"
+    },
+    {
+      "file": "S117_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S117_members.csv",
+      "bytes": 13188,
+      "sha256": "2342827c9bac7ec3fb7acfacf7154b739510e24b8477f8d26f0722a4c819f446",
+      "retrieved_at_utc": "2026-11-24T22:23:31.989780+00:00"
+    },
+    {
+      "file": "S117_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S117_rollcalls.csv",
+      "bytes": 230943,
+      "sha256": "7a794920c89d25d44933a2f3f26c9d4db2f7007a574cd14e3a787a5be311362e",
+      "retrieved_at_utc": "2026-11-24T22:23:32.228716+00:00"
+    },
+    {
+      "file": "S118_votes.csv",
+      "url": "https://voteview.com/static/data/out/votes/S118_votes.csv",
+      "bytes": 1950162,
+      "sha256": "5822e42e2c25ebf43e131dea1c48feac0d7dc08beb81a76da1dc382c4eb60014",
+      "retrieved_at_utc": "2026-11-24T22:23:32.517119+00:00"
+    },
+    {
+      "file": "S118_members.csv",
+      "url": "https://voteview.com/static/data/out/members/S118_members.csv",
+      "bytes": 12798,
+      "sha256": "90d87f952c8cb07909e7bc33b06631a58676d4ad3efef24f32f29efed8e0997c",
+      "retrieved_at_utc": "2026-11-24T22:23:32.267323+00:00"
+    },
+    {
+      "file": "S118_rollcalls.csv",
+      "url": "https://voteview.com/static/data/out/rollcalls/S118_rollcalls.csv",
+      "bytes": 171939,
+      "sha256": "a5e587407ad1b3d03df29a584e723604a80df4aa8d4c10e67bce2b2d3ecfa173",
+      "retrieved_at_utc": "2026-11-24T22:23:32.590035+00:00"
+    }
+  ],
+  "annotation_hashes": {
+    "issue_taxonomy.json": "c4a2d63bc125c45a1ce5a1bb50eff6ed1452970677836fd871a59a7a7f296fce",
+    "reviewed_motions.json": "01f26e51779a672a0946b46122a3640a8e913c53b83f2a4147ba784cddffc915"
+  },
+  "limits": [
+    "Keyword candidates are not fully reviewed issue positions",
+    "No evidence is not opposition",
+    "Voteview freshness differs from current roster freshness",
+    "No newly trained 14-issue prediction model",
+    "Only five selected historical motions have reviewed direction; not an exhaustive scorecard",
+    "Historical comparisons follow today's survivors, not the full historical Senate"
+  ]
+}

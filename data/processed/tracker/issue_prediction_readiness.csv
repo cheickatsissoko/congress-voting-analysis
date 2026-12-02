@@ -1,0 +1,15 @@
+issue_id,train,validation,test,assessment
+cannabis,0,0,0,insufficient for a standalone issue model
+marriage,0,0,0,insufficient for a standalone issue model
+healthcare,3,0,0,insufficient for a standalone issue model
+justice,2,0,0,insufficient for a standalone issue model
+guns,1,0,0,insufficient for a standalone issue model
+reproductive,1,0,0,insufficient for a standalone issue model
+immigration,1,0,0,insufficient for a standalone issue model
+climate,6,0,0,insufficient for a standalone issue model
+democracy,0,0,0,insufficient for a standalone issue model
+tax,1,1,1,insufficient for a standalone issue model
+labor,0,0,0,insufficient for a standalone issue model
+education,1,0,0,insufficient for a standalone issue model
+military,1,0,0,insufficient for a standalone issue model
+retirement,0,0,0,insufficient for a standalone issue model

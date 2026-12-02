@@ -1,0 +1,86 @@
+[
+  {
+    "issue_id": "cannabis",
+    "label": "Cannabis legalization and regulation",
+    "pattern": "\\b(cannabis|marijuana|marihuana|SAFE[R]? Banking)\\b",
+    "scope": "Separate legalization, medical research, banking and hemp; none implies all the others."
+  },
+  {
+    "issue_id": "marriage",
+    "label": "Marriage equality",
+    "pattern": "\\b(same.sex marriage|respect for marriage|defense of marriage|marriage equality|regulation of marriage)\\b",
+    "scope": "Separate civil marriage recognition from other LGBTQ issues."
+  },
+  {
+    "issue_id": "healthcare",
+    "label": "Healthcare access and affordability",
+    "pattern": "\\b(health care|healthcare|medicare|medicaid|affordable care|health insurance|prescription drugs?|insulin|single.payer)\\b",
+    "scope": "ACA, coverage and drug costs are distinct from universal healthcare or Medicare for All."
+  },
+  {
+    "issue_id": "justice",
+    "label": "Police and criminal-justice reform",
+    "pattern": "\\b(police|policing|law enforcement|criminal justice|sentencing|prison|incarcerat\\w*|qualified immunity|first step act|justice in policing)\\b",
+    "scope": "Separate policing powers, accountability, sentencing, prison policy and funding."
+  },
+  {
+    "issue_id": "guns",
+    "label": "Gun laws and firearm safety",
+    "pattern": "\\b(guns?|firearms?|background checks?|assault weapons?|safer communities)\\b",
+    "scope": "Separate background checks, ownership restrictions, enforcement and gun-owner rights."
+  },
+  {
+    "issue_id": "reproductive",
+    "label": "Abortion and reproductive rights",
+    "pattern": "\\b(abortion|reproductive|contracepti\\w*|in vitro|IVF|fetal|unborn)\\b",
+    "scope": "Motion direction and reproductive subissue must be reviewed."
+  },
+  {
+    "issue_id": "immigration",
+    "label": "Immigration, asylum and borders",
+    "pattern": "\\b(immigration|immigrant\\w*|asylum|border security|deport\\w*|aliens|citizenship|DACA)\\b",
+    "scope": "Separate border enforcement, asylum access and pathways to legal status."
+  },
+  {
+    "issue_id": "climate",
+    "label": "Climate, energy and environment",
+    "pattern": "\\b(climate|greenhouse|carbon|clean energy|renewable|fossil|oil and gas|clean air|environmental protection|coal|emissions)\\b",
+    "scope": "Package votes do not isolate climate preferences from other provisions."
+  },
+  {
+    "issue_id": "democracy",
+    "label": "Voting rights and election rules",
+    "pattern": "\\b(voting rights|voter\\w*|election\\w*|ballot\\w*|electoral|filibuster|redistrict\\w*)\\b",
+    "scope": "Election administration and debate rules are different policy dimensions."
+  },
+  {
+    "issue_id": "tax",
+    "label": "Taxes and economic distribution",
+    "pattern": "\\b(tax\\w*|internal revenue|capital gains|estate tax|child tax|corporate tax)\\b",
+    "scope": "Tax cuts, tax enforcement, distribution and revenue needs are distinct."
+  },
+  {
+    "issue_id": "labor",
+    "label": "Labor rights and wages",
+    "pattern": "\\b(minimum wage|labor union|collective bargaining|workers? rights|overtime|paid leave|national labor relations|right.to.work)\\b",
+    "scope": "A labor-agency nomination is not a direct labor-policy vote."
+  },
+  {
+    "issue_id": "education",
+    "label": "Education and student debt",
+    "pattern": "\\b(student loans?|student debt|elementary and secondary|education act|school choice|pell grant|tuition|higher education)\\b",
+    "scope": "Separate K\u201312 governance, higher education and loan relief."
+  },
+  {
+    "issue_id": "military",
+    "label": "Military action and war powers",
+    "pattern": "\\b(war powers|hostilities|military force|armed forces|declaration of war)\\b",
+    "scope": "Withdrawal, authorization, veto override and defense personnel policy differ."
+  },
+  {
+    "issue_id": "retirement",
+    "label": "Social Security and retirement",
+    "pattern": "\\b(social security|retirement|pension\\w*)\\b",
+    "scope": "Separate benefit expansion, funding, eligibility and public/private pensions."
+  }
+]
